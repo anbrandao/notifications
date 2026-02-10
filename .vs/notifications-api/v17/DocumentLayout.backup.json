@@ -7,12 +7,23 @@
       "RelativeMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|c:\\repos\\workspace\\cloudgames2f\\notifications-api\\messaging\\masstransitconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|solutionrelative:messaging\\masstransitconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|c:\\repos\\workspace\\cloudgames2f\\notifications-api\\consumers\\usercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|solutionrelative:consumers\\usercreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|c:\\repos\\workspace\\cloudgames2f\\notifications-api\\consumers\\paymentprocessednotifyconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|solutionrelative:consumers\\paymentprocessednotifyconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|c:\\repos\\workspace\\cloudgames2f\\notifications-api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D97A39F0-992C-87E3-CA44-C8DDC0A8DB44}|..\\contracts\\Contracts.csproj|c:\\repos\\workspace\\cloudgames2f\\contracts\\contratos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{AB2D95AE-EB19-45D6-AC49-534FB992C24E}|notifications-api.csproj|c:\\repos\\workspace\\cloudgames2f\\notifications-api\\notifications-api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -26,7 +37,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,6 +54,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "MassTransitConfig.cs",
+              "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Messaging\\MassTransitConfig.cs",
+              "RelativeDocumentMoniker": "Messaging\\MassTransitConfig.cs",
+              "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Messaging\\MassTransitConfig.cs",
+              "RelativeToolTip": "Messaging\\MassTransitConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:29:24.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contratos.cs",
+              "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\contracts\\Contratos.cs",
+              "RelativeDocumentMoniker": "..\\contracts\\Contratos.cs",
+              "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\contracts\\Contratos.cs",
+              "RelativeToolTip": "..\\contracts\\Contratos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T14:28:48.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-06T11:28:03.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "UserCreatedConsumer.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Consumers\\UserCreatedConsumer.cs",
               "RelativeDocumentMoniker": "Consumers\\UserCreatedConsumer.cs",
@@ -55,13 +105,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "PaymentProcessedNotifyConsumer.cs",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Consumers\\PaymentProcessedNotifyConsumer.cs",
               "RelativeDocumentMoniker": "Consumers\\PaymentProcessedNotifyConsumer.cs",
               "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Consumers\\PaymentProcessedNotifyConsumer.cs",
               "RelativeToolTip": "Consumers\\PaymentProcessedNotifyConsumer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-06T11:10:26.972Z",
               "EditorCaption": ""
@@ -74,23 +124,22 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-06T11:09:37.393Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "notifications-api",
+              "DocumentIndex": 6,
+              "Title": "notifications-api.csproj",
               "DocumentMoniker": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\notifications-api.csproj",
               "RelativeDocumentMoniker": "notifications-api.csproj",
               "ToolTip": "C:\\Repos\\Workspace\\CloudGames2F\\notifications-api\\notifications-api.csproj",
               "RelativeToolTip": "notifications-api.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-02-06T11:09:08.995Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T11:09:08.995Z"
             }
           ]
         }

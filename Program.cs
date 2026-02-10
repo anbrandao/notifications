@@ -1,4 +1,4 @@
-using notifications_api.Messaging;
+//using notifications_api.Messaging;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,7 +6,7 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-builder.Services.AddBus(builder.Configuration);
+//builder.Services.AddBus(builder.Configuration);
 
 var app = builder.Build();
 
